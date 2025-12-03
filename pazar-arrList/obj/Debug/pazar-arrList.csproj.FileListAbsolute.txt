@@ -1,0 +1,8 @@
+C:\Users\Admin\Desktop\10a programirane\pazar-arrList\pazar-arrList\bin\Debug\pazar-arrList.exe.config
+C:\Users\Admin\Desktop\10a programirane\pazar-arrList\pazar-arrList\bin\Debug\pazar-arrList.exe
+C:\Users\Admin\Desktop\10a programirane\pazar-arrList\pazar-arrList\bin\Debug\pazar-arrList.pdb
+C:\Users\Admin\Desktop\10a programirane\pazar-arrList\pazar-arrList\obj\Debug\pazar-arrList.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\10a programirane\pazar-arrList\pazar-arrList\obj\Debug\pazar-arrList.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\10a programirane\pazar-arrList\pazar-arrList\obj\Debug\pazar-arrList.exe
+C:\Users\Admin\Desktop\10a programirane\pazar-arrList\pazar-arrList\obj\Debug\pazar-arrList.pdb
+C:\Users\Admin\Desktop\10a programirane\pazar-arrList\pazar-arrList\obj\Debug\pazar-arrList.exe.config
